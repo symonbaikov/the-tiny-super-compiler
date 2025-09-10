@@ -1,0 +1,12 @@
+{
+  "name": "the-super-tiny-compiler",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "symonbaikov",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
